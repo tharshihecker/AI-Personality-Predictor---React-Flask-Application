@@ -169,11 +169,13 @@ python retrain_model.py
 - To test prediction locally, run both backend and frontend, complete the personality questionnaire, and inspect the record saved under `instance/personality_app.db`.
 - To run linting or tests (if added), add appropriate scripts to the `frontend-react/package.json` and the repository root.
 
-**Contributing**
-- Improvements, bug fixes, and documentation updates are welcome. Create a fork, make changes on a feature branch, and open a pull request.
 
-**License**
-- Add a license file if you plan to open-source this project.
+## 👨‍💻 Author
+
+Built by [tharshihecker](https://github.com/tharshihecker)
 
 ---
-If you'd like, I can also add a short `.gitignore` to exclude runtime files (DB, model blobs) and amend the commit to remove those from the repo history — tell me if you want that next.
+
+## 📝 License
+
+MIT License
